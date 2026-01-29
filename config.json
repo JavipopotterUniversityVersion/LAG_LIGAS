@@ -1,0 +1,24 @@
+{
+  "games": {
+    "smash": {
+      "n_players": 4,
+      "players_file": "leagues/smash_players.csv",
+      "matches_file": "matches/smash_matches.json"
+    },
+    "WiiSports": {
+      "n_players": 2,
+      "players_file": "leagues/WiiSports_players.csv",
+      "matches_file": "matches/WiiSports_matches.json"
+    },
+    "MarioKart": {
+      "n_players": 4,
+      "players_file": "leagues/MarioKart_players.csv",
+      "matches_file": "matches/MarioKart_matches.json"
+    },
+    "Super Monkey Ball": {
+      "n_players": 4,
+      "players_file": "leagues/MarioKart_players.csv",
+      "matches_file": "matches/MarioKart_matches.json"
+    }
+  }
+}
